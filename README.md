@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/ua-browser?color=cb3837)](https://www.npmjs.com/package/ua-browser)
 [![npm downloads](https://img.shields.io/npm/dm/ua-browser)](https://www.npmjs.com/package/ua-browser)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/ua-browser)](https://bundlephobia.com/package/ua-browser)
-[![license](https://img.shields.io/npm/l/ua-browser)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-ready-3178c6)](https://www.typescriptlang.org/)
 
 Modern TypeScript-first User-Agent parser for browser and Node.js. Zero dependencies, tree-shakable. Goes beyond UA string parsing — hardware signals and Client Hints keep device, bot, and headless detection accurate even when UA strings lie.
@@ -267,4 +267,4 @@ Zero runtime dependencies. Full bundle is 29.6KB minified, ~**9.5KB** gzip, ~**8
 
 ## License
 
-[MIT](./LICENSE) © yangtianxia
+[MITNC-1.0](./LICENSE) © yangtianxia
