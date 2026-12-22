@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/ua-browser?color=cb3837)](https://www.npmjs.com/package/ua-browser)
 [![npm downloads](https://img.shields.io/npm/dm/ua-browser)](https://www.npmjs.com/package/ua-browser)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/ua-browser)](https://bundlephobia.com/package/ua-browser)
-[![license](https://img.shields.io/npm/l/ua-browser)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-ready-3178c6)](https://www.typescriptlang.org/)
 
 TypeScript-first 的现代 User-Agent 解析库，零依赖，支持浏览器与 Node.js 双环境。不止解析 UA 字符串——额外引入硬件信号与 Client Hints，手机桌面模式、AI 爬虫、无头浏览器照样精准识别。
@@ -265,4 +265,4 @@ import {
 
 ## License
 
-[MIT](./LICENSE) © yangtianxia
+[MITNC-1.0](./LICENSE) © yangtianxia
